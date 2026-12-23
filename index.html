@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100812">
+  <title>Flowers for Janice ♡</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main class="page">
+    <div class="grain"></div>
+    <header class="heading">
+      <p class="eyebrow">A LITTLE GIFT, MADE FOR YOU</p>
+      <h1>For Janice <span>♡</span></h1>
+      <p class="subheading">A bouquet that will keep blooming.</p>
+    </header>
+
+    <section class="stage" aria-label="Animated 3D pink flower bouquet">
+      <div id="scene"></div>
+      <div class="loading" id="loading">Growing something just for you…</div>
+      <div class="hint">DRAG TO TURN THE BOUQUET</div>
+    </section>
+
+    <section class="note">
+      <p class="script">For you, Jaja.</p>
+      <p>These flowers are made of little pieces of code, but the thought behind them is real. I hope they make you smile whenever you visit.</p>
+      <p class="signoff">With love, Ash ♡</p>
+    </section>
+
+    <button id="replay" class="replay">↻ &nbsp; Let it bloom again</button>
+    <footer>MADE ESPECIALLY FOR YOU · 2026</footer>
+  </main>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
